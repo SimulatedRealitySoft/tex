@@ -1,9 +1,9 @@
-Language
+# Language
 
 [SPANISH](README.es.md)  
 English <- now
 
-# About TEX
+## About TEX
 
 TEX (Texture Encoded Xerography) is a file format created and used by our development engine (SRS Engine), which is proprietary software. It is intended for texture image manipulation.
 
